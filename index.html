@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Soporte Técnico Profesional – Asistencia remota, reparación de equipos y más. Descarga TeamViewer y AnyDesk, o saca tu turno en línea." />
+    <title>TechSupport Pro – Soporte Técnico</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">⚙️</span>
+                <span class="logo-text">TechSupport<span class="accent">Pro</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#" class="nav-tab active" data-tab="inicio">Inicio</a></li>
+                <li><a href="#" class="nav-tab" data-tab="herramientas">Herramientas</a></li>
+                <li><a href="#" class="nav-tab" data-tab="ubicacion">Ubicación</a></li>
+                <li><a href="#" class="nav-tab" data-tab="turnos">Turnos</a></li>
+            </ul>
+            <a href="#" class="btn-nav" data-tab="turnos" id="btn-nav-turno">Sacar Turno</a>
+            <button class="hamburger" id="hamburger" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== TABS WRAPPER ===== -->
+    <div id="tab-inicio" class="tab-page active-tab">
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="inicio">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <div class="badge-pill">🔧 Servicio Técnico Profesional</div>
+                <h1>Soporte Técnico<br /><span class="gradient-text">a tu alcance</span></h1>
+                <p class="hero-sub">Reparación de equipos, soporte remoto instantáneo y atención personalizada. Estamos
+                    aquí
+                    para resolver cualquier problema tecnológico.</p>
+                <div class="hero-actions">
+                    <a href="#" class="btn-primary nav-tab" id="hero-turno-btn" data-tab="turnos">
+                        <span>📋</span> Sacar mi Turno
+                    </a>
+                    <a href="#" class="btn-secondary nav-tab" data-tab="herramientas">
+                        <span>🖥️</span> Soporte Remoto
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">500+</span>
+                        <span class="stat-label">Clientes atendidos</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">99%</span>
+                        <span class="stat-label">Satisfacción</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">24/7</span>
+                        <span class="stat-label">Disponibilidad</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <span class="card-icon">🛡️</span>
+                    <span>Seguridad garantizada</span>
+                </div>
+                <div class="floating-card card-2">
+                    <span class="card-icon">⚡</span>
+                    <span>Respuesta rápida</span>
+                </div>
+                <div class="floating-card card-3">
+                    <span class="card-icon">🔗</span>
+                    <span>Conexión remota</span>
+                </div>
+                <div class="monitor-wrap">
+                    <div class="monitor">
+                        <div class="monitor-screen">
+                            <div class="code-line" style="width:70%"></div>
+                            <div class="code-line" style="width:50%"></div>
+                            <div class="code-line" style="width:80%"></div>
+                            <div class="code-line" style="width:40%"></div>
+                            <div class="code-line" style="width:65%"></div>
+                            <div class="code-line short" style="width:30%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SERVICIOS ===== -->
+        <section class="services" id="servicios">
+            <div class="container">
+                <div class="services-grid">
+                    <div class="service-card sc-1">
+                        <div class="sc-icon">💻</div>
+                        <h3>Reparación de Equipos</h3>
+                        <p>PCs, laptops y periféricos. Diagnóstico gratuito.</p>
+                    </div>
+                    <div class="service-card sc-2">
+                        <div class="sc-icon">🌐</div>
+                        <h3>Soporte Remoto</h3>
+                        <p>Asistencia en tiempo real desde cualquier lugar.</p>
+                    </div>
+                    <div class="service-card sc-3">
+                        <div class="sc-icon">🔒</div>
+                        <h3>Seguridad y Antivirus</h3>
+                        <p>Eliminación de malware y protección avanzada.</p>
+                    </div>
+                    <div class="service-card sc-4">
+                        <div class="sc-icon">📡</div>
+                        <h3>Redes y Conectividad</h3>
+                        <p>Configuración de redes Wi-Fi y solución de problemas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div><!-- /tab-inicio -->
+
+    <div id="tab-herramientas" class="tab-page">
+        <!-- ===== HERRAMIENTAS REMOTAS ===== -->
+        <section class="tools-section" id="herramientas">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Soporte Remoto</span>
+                    <h2>Herramientas de <span class="gradient-text">Acceso Remoto</span></h2>
+                    <p>Para brindarte asistencia remota, instala una de estas herramientas seguras y compártenos tu ID
+                        con
+                        un clic.</p>
+                </div>
+
+                <div class="tools-grid">
+                    <!-- TeamViewer -->
+                    <div class="tool-card" id="teamviewer-card">
+                        <div class="tool-header tv">
+                            <div class="tool-logo-wrap">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/TeamViewer_logo.svg/512px-TeamViewer_logo.svg.png"
+                                    alt="TeamViewer logo" class="tool-logo-img"
+                                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                                <div class="tool-logo-fallback tv-fb" style="display:none">TV</div>
+                            </div>
+                            <div>
+                                <h3>TeamViewer</h3>
+                                <span class="tool-badge">Recomendado</span>
+                            </div>
+                        </div>
+                        <p class="tool-desc">Herramienta de soporte remoto profesional. Permite a nuestro equipo
+                            conectarse
+                            de forma segura y cifrada a tu equipo.</p>
+                        <ul class="tool-features">
+                            <li>✅ Cifrado de extremo a extremo</li>
+                            <li>✅ Fácil de usar</li>
+                            <li>✅ Sin instalación compleja</li>
+                        </ul>
+                        <div class="tool-actions">
+                            <a href="https://download.teamviewer.com/download/TeamViewer_Setup.exe"
+                                class="btn-download tv-btn" id="tv-download-btn" target="_blank" rel="noopener">
+                                <span class="dl-icon">⬇️</span> Descargar TeamViewer
+                            </a>
+                            <div class="tool-steps">
+                                <p class="steps-title">¿Cómo usarlo?</p>
+                                <div class="steps">
+                                    <div class="step"><span class="sn">1</span> Descarga e instala</div>
+                                    <div class="step"><span class="sn">2</span> Ábrelo y anota tu ID</div>
+                                    <div class="step"><span class="sn">3</span> Llámanos y comparte el ID</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AnyDesk -->
+                    <div class="tool-card" id="anydesk-card">
+                        <div class="tool-header ad">
+                            <div class="tool-logo-wrap">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Anydesk_logo.svg/512px-Anydesk_logo.svg.png"
+                                    alt="AnyDesk logo" class="tool-logo-img"
+                                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                                <div class="tool-logo-fallback ad-fb" style="display:none">AD</div>
+                            </div>
+                            <div>
+                                <h3>AnyDesk</h3>
+                                <span class="tool-badge ad-badge">Ultrarrápido</span>
+                            </div>
+                        </div>
+                        <p class="tool-desc">Solución ligera y veloz para soporte remoto. Ideal cuando necesitas una
+                            conexión de baja latencia.</p>
+                        <ul class="tool-features">
+                            <li>✅ Alta velocidad de transmisión</li>
+                            <li>✅ Muy liviano</li>
+                            <li>✅ Portable (sin instalación)</li>
+                        </ul>
+                        <div class="tool-actions">
+                            <a href="https://anydesk.com/en/downloads/thank-you?dv=win_exe" class="btn-download ad-btn"
+                                id="ad-download-btn" target="_blank" rel="noopener">
+                                <span class="dl-icon">⬇️</span> Descargar AnyDesk
+                            </a>
+                            <div class="tool-steps">
+                                <p class="steps-title">¿Cómo usarlo?</p>
+                                <div class="steps">
+                                    <div class="step"><span class="sn">1</span> Descarga el ejecutable</div>
+                                    <div class="step"><span class="sn">2</span> Ábrelo y copia tu dirección</div>
+                                    <div class="step"><span class="sn">3</span> Compártenos el número</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div><!-- /tab-herramientas -->
+
+    <div id="tab-ubicacion" class="tab-page">
+        <!-- ===== UBICACIÓN ===== -->
+        <section class="location-section" id="ubicacion">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Dónde estamos</span>
+                    <h2>Nuestra <span class="gradient-text">Ubicación</span></h2>
+                    <p>Visítanos en nuestras instalaciones. Estamos disponibles de lunes a sábado.</p>
+                </div>
+
+                <div class="location-grid">
+                    <div class="location-info">
+                        <div class="info-card ic-1">
+                            <span class="ic-icon">📍</span>
+                            <div>
+                                <strong>Dirección</strong>
+                                <p>Sangolquí, Ecuador</p>
+                            </div>
+                        </div>
+                        <div class="info-card ic-2">
+                            <span class="ic-icon">🕐</span>
+                            <div>
+                                <strong>Horario de atención</strong>
+                                <p>Lunes – Viernes: 8:00 am – 6:00 pm<br />Sábado: 9:00 am – 2:00 pm</p>
+                            </div>
+                        </div>
+                        <div class="info-card ic-3">
+                            <span class="ic-icon">📞</span>
+                            <div>
+                                <strong>Teléfono</strong>
+                                <p>+593 98 723 4662</p>
+                            </div>
+                        </div>
+                        <div class="info-card ic-4">
+                            <span class="ic-icon">✉️</span>
+                            <div>
+                                <strong>Correo electrónico</strong>
+                                <p>escobarj732@gmail.com</p>
+                            </div>
+                        </div>
+                        <a href="https://maps.google.com/?q=Av.+Principal+123" target="_blank" class="btn-directions">
+                            🗺️ Cómo llegar
+                        </a>
+                    </div>
+
+                    <div class="map-container">
+                        <iframe title="Ubicación del negocio" id="business-map"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.852!2d-79.0!3d-2.2!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMsKwMTInMDAuMCJTIDc5wrAwMCcwMC4wIlc!5e0!3m2!1ses!2sec!4v1000000000000!5m2!1ses!2sec"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                        <div class="map-overlay">
+                            <div class="map-pin-label">
+                                <span>📍</span> TechSupport Pro
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div><!-- /tab-ubicacion -->
+
+    <div id="tab-turnos" class="tab-page">
+        <!-- ===== SISTEMA DE TURNOS ===== -->
+        <section class="turns-section" id="turnos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Sin esperas</span>
+                    <h2>Asistente de <span class="gradient-text">Turnos</span></h2>
+                    <p>Solicita tu turno y te atendemos en orden. Rápido, sencillo y sin filas.</p>
+                </div>
+
+                <div class="turns-wrapper">
+                    <!-- Panel de solicitud -->
+                    <div class="turn-request-panel">
+                        <div class="turn-form-card" id="turn-form-card">
+                            <h3>📋 Solicitar Turno</h3>
+                            <form id="turn-form">
+                                <div class="form-group">
+                                    <label for="client-name">Nombre completo</label>
+                                    <input type="text" id="client-name" placeholder="Ej: Juan Pérez" required />
+                                </div>
+                                <div class="form-group">
+                                    <label for="client-phone">Teléfono (opcional)</label>
+                                    <div class="phone-input-wrap">
+                                        <span class="phone-prefix">🇪🇨 +593</span>
+                                        <input type="tel" id="client-phone" placeholder="Ej: 98 765 4321"
+                                            maxlength="12" />
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="service-type">Tipo de servicio</label>
+                                    <select id="service-type" required>
+                                        <option value="" disabled selected>Selecciona el servicio</option>
+                                        <option value="reparacion">🔧 Reparación de Equipo</option>
+                                        <option value="remoto">🌐 Soporte Remoto</option>
+                                        <option value="virus">🔒 Limpieza de Virus</option>
+                                        <option value="red">📡 Configuración de Red</option>
+                                        <option value="otro">📌 Otro</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="client-note">Descripción breve (opcional)</label>
+                                    <textarea id="client-note" placeholder="Describe tu problema brevemente…"
+                                        rows="3"></textarea>
+                                </div>
+                                <button type="submit" class="btn-submit" id="submit-turn-btn">
+                                    <span>🎟️</span> Obtener mi Turno
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Ticket generado -->
+                        <div class="ticket-card" id="ticket-card" style="display:none">
+                            <div class="ticket-header">
+                                <span class="ticket-emoji">🎉</span>
+                                <h3>¡Turno asignado!</h3>
+                            </div>
+                            <div class="ticket-number-wrap">
+                                <p class="ticket-label">Tu número de turno</p>
+                                <div class="ticket-number" id="ticket-number">A-01</div>
+                            </div>
+                            <div class="ticket-details">
+                                <div class="td-row"><span>👤 Nombre</span><strong id="td-name">—</strong></div>
+                                <div class="td-row"><span>🔧 Servicio</span><strong id="td-service">—</strong></div>
+                                <div class="td-row"><span>⏱️ Espera est.</span><strong id="td-wait">—</strong></div>
+                                <div class="td-row"><span>🕐 Hora</span><strong id="td-time">—</strong></div>
+                            </div>
+                            <button class="btn-new-turn" id="btn-new-turn">
+                                ↩ Solicitar otro turno
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Pantalla de turnos en vivo -->
+                    <div class="turn-display-panel">
+                        <div class="display-header">
+                            <h3>📺 Turnos en Vivo</h3>
+                            <div class="live-dot"><span></span> EN VIVO</div>
+                        </div>
+
+                        <div class="current-turn-box">
+                            <p class="ct-label">Atendiendo ahora</p>
+                            <div class="ct-number" id="current-turn-display">—</div>
+                            <p class="ct-service" id="current-service-display">En espera de primer turno</p>
+                        </div>
+
+                        <div class="queue-section">
+                            <div class="queue-header">
+                                <span>Cola de espera</span>
+                                <span class="queue-count" id="queue-count">0 turnos</span>
+                            </div>
+                            <div class="queue-list" id="queue-list">
+                                <div class="empty-queue">
+                                    <span>🟢</span>
+                                    <p>No hay turnos en cola.<br />¡Serás el primero!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Controles de administrador -->
+                        <div class="admin-panel">
+                            <button class="btn-next-turn" id="btn-next-turn">
+                                ▶ Llamar siguiente turno
+                            </button>
+                            <button class="btn-reset" id="btn-reset">
+                                🔄 Reiniciar sistema
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div><!-- /tab-turnos -->
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-icon">⚙️</span>
+                    <span class="logo-text">TechSupport<span class="accent">Pro</span></span>
+                    <p>Tu aliado tecnológico de confianza. Soluciones rápidas, seguras y personalizadas.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#" class="nav-tab" data-tab="inicio">Inicio</a></li>
+                        <li><a href="#" class="nav-tab" data-tab="herramientas">Herramientas</a></li>
+                        <li><a href="#" class="nav-tab" data-tab="ubicacion">Ubicación</a></li>
+                        <li><a href="#" class="nav-tab" data-tab="turnos">Turnos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#">Reparación de equipos</a></li>
+                        <li><a href="#">Soporte remoto</a></li>
+                        <li><a href="#">Seguridad y antivirus</a></li>
+                        <li><a href="#">Redes y conectividad</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contáctanos</h4>
+                    <p>📞 0987234662</p>
+                    <p>✉️ escobarj732@gmail.com</p>
+                    <p>📍 Sangolqui, Ecuador</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 TechSupport Pro. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
